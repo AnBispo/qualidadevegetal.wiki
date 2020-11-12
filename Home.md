@@ -2,7 +2,7 @@ Welcome to the qualidadevegetal wiki!
 
 **Projeto 1:** Elaborar publicação sobre as ações de fiscalização da rastreabilidade e requisitos mínimos dos produtos hortícolas.
 
-![FLVs](https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-vegetal/arquivos/referencial-fotografico/fotos-capa/153143701.jpg.png =250x)
+![FLVs](https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-vegetal/arquivos/referencial-fotografico/fotos-capa/153143701.jpg =250x)
 
 
 
