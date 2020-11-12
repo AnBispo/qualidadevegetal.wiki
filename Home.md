@@ -2,11 +2,11 @@ Welcome to the qualidadevegetal wiki!
 
 Projeto 1: Elaborar publicação sobre as ações de fiscalização da rastreabilidade e requisitos mínimos dos produtos hortícolas.
 
-![FLVs](https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-vegetal/arquivos/referencial-fotografico/fotos-capa/153143701.jpg)
+![FLVs](https://www.gov.br/agricultura/pt-br/assuntos/inspecao/produtos-vegetal/arquivos/referencial-fotografico/fotos-capa/153143701.jpg){width=250px}
 
 
 
-Fase 1: Elaboração da estrutura da publicação - finalizada; link - rastreabilidade-flv.netlify.app
+Fase 1: Elaboração da estrutura da publicação - [Estrutura da publicação](https://rastreabilidade-flv.netlify.app/); 
 Fase 2: Convite aos colaboradores - em curso;
 Fase 3: Produção do conteúdo - início 14/11/2020 até 24/11/2020;
 Fase 4: Revisão do conteúdo - 26/11/2020;
